@@ -1,0 +1,7 @@
+// List with Elements of Different Types
+
+function main returns integer;
+    errorList: list of integer is (1, 10, 2.5e2);
+begin
+    errorList(1);
+end;

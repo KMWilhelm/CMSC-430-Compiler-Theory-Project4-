@@ -1,0 +1,5 @@
+function main returns integer;
+begin
+    fold right + (x, y) 
+    endfold;
+end;

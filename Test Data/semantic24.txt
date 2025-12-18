@@ -1,0 +1,11 @@
+-- Test Case: Case Types Mismatch
+
+function main returns integer;
+    a: real is 2.7;
+begin
+    switch a is
+        case 1 => 1;    
+        case 2.9 => 2;    
+        others => 3;
+    endswitch;
+end;
